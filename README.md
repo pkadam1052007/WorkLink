@@ -281,7 +281,9 @@ Planned features:
 
 IT Diploma Student | Future Cyber Security Engineer | ASP.NET Developer
 
-Contact: (add email, LinkedIn or Twitter link)
+Contact: 
+Email: prabhavkadam07@gmail.com
+Linkedin : www.linkedin.com/in/prabhav-kadam-0097852a8
 
 ---
 
